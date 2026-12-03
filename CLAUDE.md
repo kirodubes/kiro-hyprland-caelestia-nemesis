@@ -1,5 +1,17 @@
 # kiro-hyprland-caelestia — Claude project instructions
 
+**This is kiro-hyprland-caelestia-nemesis, the testing twin of `~/KIRO/kiro-hyprland-caelestia`** (cloned with full history from production `591b045`,
+2026-12-03). Package `kiro-hyprland-caelestia-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-hyprland-caelestia-nemesis`, flow `flow-kiro-hyprland-caelestia-nemesis`,
+nemesis_repo) provides/conflicts `kiro-hyprland-caelestia`: an opt-in swap, never on an ISO list. Every change to this edition is
+tested here first (Erik, 2026-12-03: a `-nemesis` twin for every tiling WM). **Hold:** nothing goes to production
+until Erik promotes all KiroTux ISOs at once, after considerable testing.
+
+**Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
+`production` = `~/KIRO/kiro-hyprland-caelestia`). **Differs from production:** the session wrapper calls `kiro-seed-config`
+(.config/kiro-hyprland-caelestia .config/caelestia) so a user without the config folder still gets it (study: Kiro-HQ
+`STUDIES/TWM-CONFIG-FOLDER-STUDY.md`). **Break test** every round:
+`~/.bin/kirotux-break-test.sh --host <box-ip> kiro-hyprland-caelestia-nemesis`.
+
 ## Overview
 Config package for the **Kiro Hyprland (Caelestia) edition**: the Hyprland member of the KIROTUX Wayland line
 paired with the Caelestia shell (sibling to [kiro-hyprland-noctalia](../kiro-hyprland-noctalia/CLAUDE.md) and

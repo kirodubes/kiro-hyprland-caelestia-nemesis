@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026.12.03
+
+### What Changed
+- New testing twin `kiro-hyprland-caelestia-nemesis` (opt-in, not on any ISO), cloned with full history from
+  production `591b045`. First change: a user without `~/.config/kiro-hyprland-caelestia` (made before the edition was installed, or a
+  deleted folder) can log in again. Hyprland refuses a `--config` path that does not exist, so the login fell back
+  to the greeter.
+
+### Technical Details
+- `usr/bin/kiro-hyprland-caelestia-session`: before `exec uwsm`, `[ -x /usr/local/bin/kiro-seed-config ] && kiro-seed-config .config/kiro-hyprland-caelestia .config/caelestia`
+  (new helper in kiro-system-files: copies each `/etc/skel` path only when nothing is there; guarded, no
+  dependency). The paths are the ones ATT seeds for this edition.
+
+### Files Modified
+- `usr/bin/kiro-hyprland-caelestia-session`
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.12.02
 
 ### What Changed

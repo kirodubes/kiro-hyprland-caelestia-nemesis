@@ -1,5 +1,7 @@
 # kiro-hyprland-caelestia
 
+> **Testing twin** of [kiro-hyprland-caelestia](https://github.com/kirodubes/kiro-hyprland-caelestia): installs instead of it (`provides`/`conflicts`) to test changes before they reach the released edition. Not for daily use.
+
 The **Kiro Hyprland (Caelestia) edition**: the Hyprland member of the KIROTUX Wayland line paired with the
 **Caelestia** desktop shell. Public, open-core, shipped through the Kiro package repo (`nemesis_repo`).
 
