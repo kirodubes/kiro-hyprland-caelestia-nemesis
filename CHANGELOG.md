@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026.12.08
+
+### What Changed
+- **No more Variety settings window at login.** Variety started twice: once from this edition's `hyprland.lua` and
+  once from the autostart folder. The second start found it running and opened its Preferences. It now starts only
+  from the autostart folder, as on the other Hyprland editions (found on riker).
+
+### Technical Details
+- Removed `on_start("variety")` from `hyprland.lua`. The session runs under uwsm, which activates
+  `xdg-desktop-autostart.target`, so systemd starts `~/.config/autostart/variety.desktop` (riker: hyprland.lua at
+  15:27:22, `app-variety@autostart.service` at 15:27:23). systemd's autostart generator ignores
+  `X-GNOME-Autostart-Delay`, so both starts landed within a second. A comment now says not to add it back.
+
+### Files Modified
+- `etc/skel/.config/kiro-hyprland-caelestia/hyprland.lua`
+
 ## 2026.12.05
 
 ### What Changed
